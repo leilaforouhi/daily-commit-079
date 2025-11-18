@@ -1,4 +1,4 @@
-def sort_numbers(numbers):
+def sort_numbers(number):
     return sorted(numbers)
 
 if __name__ == "__main__":
